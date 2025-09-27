@@ -1,0 +1,238 @@
+exercise_id,session_id,exercise_name,prescription,exercise_name_norm
+1,1,Bench,,Barbell Bench Press
+2,1,Incline DB press,,Dumbbell Incline Bench Press
+3,2,High row,,High Row (Machine)
+4,4,Wide grip lat pull down,,Lat Pulldown (Wide Grip)
+5,6,Tricep pushdown,,Cable Triceps Pushdown
+6,6,Preacher curl,,Preacher Curl (Machine)
+7,7,Shoulder press,1x6-8,Shoulder Press Machine
+8,8,Squat,2x4-6,Barbell Back Squat
+9,10,Seated Leg Curl,2x8-10,Seated Leg Curl
+10,12,Bulgarian split squat,,Dumbbell Bulgarian Split Squat
+11,13,RDL,2x6-8,Romanian Deadlift
+12,14,Quad Extension,1x8-10 (at universal city rn),Leg Extension (Machine)
+13,15,Abduction,1x10-15,Hip Abduction (Machine)
+14,15,Adduction,1x10-15,Hip Adduction (Machine)
+15,16,Bench,2x3-6,Barbell Bench Press
+16,16,Lateral raises,2x10-15,Dumbbell Lateral Raise
+17,17,Incline Smith,2x8-10,Smith Machine Incline Press
+18,19,Flys,1x8-10,Machine Chest Fly
+19,20,Jm press,1x6-10,JM Press
+20,21,Tricep push down,2x8-10,Cable Triceps Pushdown
+21,23,Shoulder press,1x6-8,Shoulder Press Machine
+22,24,Close Grip lat pull down,2x8-10,Lat Pulldown (Close Grip)
+23,30,Reverse fly single arm (rear delts),2x15-20,Reverse Pec Deck (Single Arm)
+24,32,Preacher curl,2x8-10,Preacher Curl (Machine)
+25,33,Hammer curl,2x15-20 (so about 7-10 each hand),Dumbbell Hammer Curl
+26,36,Squat,,Barbell Back Squat
+27,40,Single leg Quad extension,2x6-10,Leg Extension (Single-Leg)
+28,43,Bench,2x3-6,Barbell Bench Press
+29,45,Incline DB press,1x4-6,Dumbbell Incline Bench Press
+30,45,High row,2x6-8,High Row (Machine)
+31,45,Wide grip lat pull down,2x6-8,Lat Pulldown (Wide Grip)
+32,47,Tricep pushdown,1x6-8,Cable Triceps Pushdown
+33,47,Free weight Preacher curl,1x6-8,Preacher Curl (Freeweight)
+34,47,Machine preacher,,Preacher Curl (Machine)
+35,48,Seated Leg Curl,2x8-10,Seated Leg Curl
+36,48,Squat,2x4-6,Barbell Back Squat
+37,49,RDL,2x6-8,Romanian Deadlift
+38,49,Single leg Quad Extension,1x8-10,Single leg Quad Extension
+39,49,Abduction,1x10-15,Hip Abduction (Machine)
+40,50,Bench,2x3-6,Barbell Bench Press
+41,52,Lateral raises,2x10-15,Dumbbell Lateral Raise
+42,54,Db incline,,Db incline
+43,55,Free motion genesis Flys,1x8-10,Free motion genesis Flys
+44,58,Tricep dip machine,,Tricep dip machine
+45,59,Shoulder press,1x6-8,Shoulder Press Machine
+46,61,Single arm Reverse fly (rear delts),2x15-20,Reverse Pec Deck (Single Arm)
+47,63,High Row,2x8-10,High Row (Machine)
+48,64,Wide Grip lat pull down,2x8-10,Lat Pulldown (Wide Grip)
+49,65,Neutral low grip seated row,1x8-10,Seated Row (Neutral Low Grip)
+50,65,Preacher curl,2x8-10,Preacher Curl (Machine)
+51,65,Hammer curl,2x15-20 (so about 7-10 each hand),Dumbbell Hammer Curl
+52,66,Fore arm curls for bottom,,Fore arm curls for bottom
+53,68,Squat,2x3-6,Barbell Back Squat
+54,70,SL Quad extension,1x6-10,SL Quad extension
+55,70,Hamstring curl,1x6-8,Lying Leg Curl
+56,72,Tricep pushdown,,Cable Triceps Pushdown
+57,73,Preacher curl,2x6-8,Preacher Curl (Machine)
+58,73,Lateral raises,1x10-15,Dumbbell Lateral Raise
+59,74,Shoulder press,1x6-8,Shoulder Press Machine
+60,75,Chest fly,1x6-8,Machine Chest Fly
+61,76,Incline smith press,2x4-6,Incline smith press
+62,78,Wide grip lat pull down,2x6-8,Lat Pulldown (Wide Grip)
+63,79,High row,1x6-8,High Row (Machine)
+64,80,Squat,2x4-6,Barbell Back Squat
+65,82,SL Quad Extension,1x8-10,Leg Extension (Single-Leg)
+66,82,Abduction,1x10-15,Hip Abduction (Machine)
+67,83,Bench,2x3-6,Barbell Bench Press
+68,83,Incline DB,,Dumbbell Incline Bench Press
+69,83,Lateral raises,2x10-15,Dumbbell Lateral Raise
+70,85,Incline Smith,,Smith Machine Incline Press
+71,86,Flys,1x8-10,Machine Chest Fly
+72,87,SA Tricep push down,2x8-10,Cable Triceps Pushdown (Single Arm)
+73,90,Shoulder press,1x6-8,Shoulder Press Machine
+74,92,Single arm Reverse fly (rear delts),2x15-20,Reverse Pec Deck (Single Arm)
+75,94,High Row,2x8-10,High Row (Machine)
+76,95,Wide Grip lat pull down,2x8-10,Lat Pulldown (Wide Grip)
+77,96,Low row,,Low Row (Machine)
+78,97,Free weight Preacher curl,2x8-10,Preacher Curl (Freeweight)
+79,99,Hammer curl,2x15-20 (so about 7-10 each hand),Dumbbell Hammer Curl
+80,102,Squat,2x3-6,Barbell Back Squat
+81,104,SL Quad extension,1x6-10,SL Quad extension
+82,105,Hamstring curl,1x6-8,Lying Leg Curl
+83,108,Bench,,Barbell Bench Press
+84,108,Incline DB press,1x4-6,Dumbbell Incline Bench Press
+85,108,Machine fly,,Machine Chest Fly
+86,108,High row,2x6-8,High Row (Machine)
+87,108,Wide grip lat pull down,2x6-8,Lat Pulldown (Wide Grip)
+88,109,SA Tricep pushdown,1x6-8,SA Tricep pushdown
+89,111,Squat,2x4-6,Barbell Back Squat
+90,113,RDL,,Romanian Deadlift
+91,113,SL Quad Extension,1x8-10,Leg Extension (Single-Leg)
+92,113,Abduction,1x10-15,Hip Abduction (Machine)
+93,114,Bench,2x3-6,Barbell Bench Press
+94,115,Incline Smith,,Smith Machine Incline Press
+95,117,Lateral raises,2x10-15,Dumbbell Lateral Raise
+96,119,Flys,1x8-10,Machine Chest Fly
+97,120,Unilateral Tricep push down,2x8-10,Cable Triceps Pushdown (Single Arm)
+98,121,Shoulder press,1x6-8,Shoulder Press Machine
+99,122,Single arm Reverse fly (rear delts),2x15-20,Reverse Pec Deck (Single Arm)
+100,124,High Row,2x8-10,High Row (Machine)
+101,126,Wide Grip lat pull down,2x8-10,Lat Pulldown (Wide Grip)
+102,128,Low row,,Low Row (Machine)
+103,128,Free weight Preacher curl,2x8-10,Preacher Curl (Freeweight)
+104,129,Hammer curl,2x15-20 (so about 7-10 each hand),Dumbbell Hammer Curl
+105,132,Squat,2x3-6,Barbell Back Squat
+106,134,Hamstring curl,1x6-8,Lying Leg Curl
+107,135,SL Quad extension,1x6-10,SL Quad extension
+108,138,Bench,,Barbell Bench Press
+109,138,Incline DB press,1x4-6,Dumbbell Incline Bench Press
+110,138,Machine fly,,Machine Chest Fly
+111,138,High row,2x6-8,High Row (Machine)
+112,138,Wide grip lat pull down,2x6-8,Lat Pulldown (Wide Grip)
+113,139,UNI Tricep pushdown,1x6-8,UNI Tricep pushdown
+114,140,Squat,2x4-6,Barbell Back Squat
+115,142,RDL,,Romanian Deadlift
+116,142,SL Quad Extension,1x8-10,Leg Extension (Single-Leg)
+117,142,Seated Leg Curl,,Seated Leg Curl
+118,142,Abduction,1x10-15,Hip Abduction (Machine)
+119,143,Bench,2x3-6,Barbell Bench Press
+120,146,Incline DB,,Dumbbell Incline Bench Press
+121,146,Flys,1x8-10,Machine Chest Fly
+122,146,Unilateral Tricep push down,2x8-10,Cable Triceps Pushdown (Single Arm)
+123,149,Shoulder press,1x6-8,Shoulder Press Machine
+124,150,Single arm Reverse fly (rear delts),2x15-20,Reverse Pec Deck (Single Arm)
+125,150,High Row,2x8-10,High Row (Machine)
+126,150,Wide Grip lat pull down,2x8-10,Lat Pulldown (Wide Grip)
+127,152,Free weight Preacher curl,2x8-10,Preacher Curl (Freeweight)
+128,153,Hammer curl,2x15-20 (so about 7-10 each hand),Dumbbell Hammer Curl
+129,156,Squat,2x3-6,Barbell Back Squat
+130,156,Hamstring curl,1x6-8,Lying Leg Curl
+131,156,SL Quad extension,1x6-10,SL Quad extension
+132,158,Db Shoulder press,1x6-8,Dumbbell Shoulder Press
+133,159,Preacher curl,2x6-8,Preacher Curl (Machine)
+134,159,Lateral raises,1x10-15,Dumbbell Lateral Raise
+135,159,Chest fly,1x6-8,Machine Chest Fly
+136,159,Incline smith press,2x4-6,Incline smith press
+137,161,Wide grip lat pull down,2x6-8,Lat Pulldown (Wide Grip)
+138,163,High row,1x6-8,High Row (Machine)
+139,164,Squat,2x4-6,Barbell Back Squat
+140,166,SL Quad Extension,1x8-10,Leg Extension (Single-Leg)
+141,166,Seated Leg Curl,,Seated Leg Curl
+142,166,Adduction,1x10-15,Hip Adduction (Machine)
+143,168,Bench,2x3-6,Barbell Bench Press
+144,169,Incline DB,,Dumbbell Incline Bench Press
+145,169,Flys,1x8-10,Machine Chest Fly
+146,169,Unilateral Tricep push down,2x8-10,Cable Triceps Pushdown (Single Arm)
+147,170,Shoulder press,1x6-8,Shoulder Press Machine
+148,172,Single arm Reverse fly (rear delts),2x15-20,Reverse Pec Deck (Single Arm)
+149,174,High Row,2x8-10,High Row (Machine)
+150,174,Wide Grip lat pull down,2x8-10,Lat Pulldown (Wide Grip)
+151,176,Low row,,Low Row (Machine)
+152,177,Free weight Preacher curl,2x8-10,Preacher Curl (Freeweight)
+153,177,Hammer curl,2x15-20 (so about 7-10 each hand),Dumbbell Hammer Curl
+154,178,Squat,2x3-6,Barbell Back Squat
+155,179,Quad extension,1x6-10,Quad extension
+156,179,Hamstring curl,1x6-8,Lying Leg Curl
+157,183,Bench,,Barbell Bench Press
+158,184,Incline DB press,1x4-6,Dumbbell Incline Bench Press
+159,184,Machine fly,,Machine Chest Fly
+160,184,High row,2x6-8,High Row (Machine)
+161,184,Wide grip lat pull down,2x6-8,Lat Pulldown (Wide Grip)
+162,184,Science based Tricep pushdown,1x6-8,Cable Triceps Pushdown
+163,187,Squat,2x4-6,Barbell Back Squat
+164,188,Seated Leg Curl,,Seated Leg Curl
+165,189,SL Quad Extension,1x8-10,Leg Extension (Single-Leg)
+166,190,Abduction,1x10-15,Hip Abduction (Machine)
+167,192,Bench,2x3-6,Barbell Bench Press
+168,192,Incline DB,,Dumbbell Incline Bench Press
+169,193,Flys,1x8-10,Machine Chest Fly
+170,193,Unilateral Tricep push down,2x8-10,Cable Triceps Pushdown (Single Arm)
+171,194,Shoulder press,1x6-8,Shoulder Press Machine
+172,195,Reverse fly (rear delts),2x15-20,Reverse Pec Deck
+173,196,High Row,2x5-8,High Row (Machine)
+174,197,Wide grip lat pull down,2x8-10,Lat Pulldown (Wide Grip)
+175,197,Low row,1x8-10,Low Row (Machine)
+176,198,Preacher curl,2x8-10,Preacher Curl (Machine)
+177,200,Hammer curl,2x15-20 (so about 7-10 each hand),Dumbbell Hammer Curl
+178,202,Hamstring curl,1x6-8,Lying Leg Curl
+179,202,Squat,2x3-6,Barbell Back Squat
+180,203,Rdls,2x8-10,Rdls
+181,203,Uni Quad extension,1x6-10,Leg Extension (Single-Leg)
+182,204,Adduction,1x10-15,Hip Adduction (Machine)
+183,205,Bench,1x3-6,Barbell Bench Press
+184,206,Incline DB press,1x4-7,Dumbbell Incline Bench Press
+185,209,Pec deck,1 x 5-10,Pec Deck Fly
+186,209,High row,2x6-8,High Row (Machine)
+187,210,Wide grip lat pull down,2x6-8,Lat Pulldown (Wide Grip)
+188,211,Cuffed uni Tricep pushdown,1x6-8,"Cable Triceps Pushdown (Single Arm, Cuffed)"
+189,212,Mach Preacher curl,1x6-8,Preacher Curl (Machine)
+190,212,Shoulder press machine neutral grip,1x6-8,Shoulder Press Machine (Neutral)
+191,213,Seated Leg Curl,2x8-10,Seated Leg Curl
+192,215,Uni lateral Quad Extension,1x5-8,Leg Extension (Single-Leg)
+193,215,Squat,2x4-6,Barbell Back Squat
+194,217,RDL,1x6-8,Romanian Deadlift
+195,218,Adduction,1x10-15,Hip Adduction (Machine)
+196,220,Light pause Bench,2x4-6,Barbell Bench Press (Paused)
+197,222,Lateral raises,2x10-15,Dumbbell Lateral Raise
+198,222,Incline Smith/db,2x8-10,Smith/Dumbbell Incline Press
+199,223,Flys,1x8-10,Machine Chest Fly
+200,224,Tricep push down,2x8-10,Cable Triceps Pushdown
+201,224,Dip Mach,1x6-10,Machine Triceps Dip
+202,225,Frontal plane Shoulder press,1x6-8,Shoulder Press Machine (Neutral/Frontal)
+203,226,Reverse fly (rear delts),2x10-20,Reverse Pec Deck
+204,227,High Row,2x5-10,High Row (Machine)
+205,229,Wide grip lat pull down,2x8-10,Lat Pulldown (Wide Grip)
+206,230,Sagittal plane lat movement,1x8-10,Sagittal plane lat movement
+207,231,Preacher curl,2x8-10,Preacher Curl (Machine)
+208,232,Hammer curl,2x15-20 (so about 7-10 each hand),Dumbbell Hammer Curl
+209,234,Bench,1x3-6,Barbell Bench Press
+210,235,Incline DB press,1x4-7,Dumbbell Incline Bench Press
+211,235,Pec deck,1 x 5-10,Pec Deck Fly
+212,235,High row,2x6-8,High Row (Machine)
+213,235,Weighted pull up,2x6-8,Weighted Pull-Up
+214,235,Uni Tricep pushdown,1x6-8,Uni Tricep pushdown
+215,236,Mach Preacher curl,1x6-8,Preacher Curl (Machine)
+216,237,Shoulder press dumbbells or machine,1x6-8,Shoulder press dumbbells or machine
+217,238,Seated Leg Curl,2x8-10,Seated Leg Curl
+218,240,Uni lateral Quad Extension,1x5-8,Leg Extension (Single-Leg)
+219,240,Squat,2x4-6,Barbell Back Squat
+220,240,RDL,1x6-8,Romanian Deadlift
+221,243,Light pause Bench,2x3-6,Barbell Bench Press (Paused)
+222,244,Lateral raises,2x10-15,Dumbbell Lateral Raise
+223,245,Flys,1x8-10,Machine Chest Fly
+224,246,Tricep push down,2x8-10,Cable Triceps Pushdown
+225,247,Dip press,1x6-10,Machine Triceps Dip
+226,247,Frontal plane Shoulder press,1x6-8,Shoulder Press Machine (Neutral/Frontal)
+227,248,Reverse fly (rear delts),2x10-20,Reverse Pec Deck
+228,250,High Row,2x5-10,High Row (Machine)
+229,251,Weighted pull ups,2x8-10,Weighted Pull-Up
+230,251,Sagittal plane lat movement,1x8-10,Sagittal plane lat movement
+231,252,Preacher curl,2x8-10,Preacher Curl (Machine)
+232,252,Hammer curl,2x15-20 (so about 7-10 each hand),Dumbbell Hammer Curl
+233,255,Hamstring curl,1x6-8,Lying Leg Curl
+234,256,Squat,2x3-6,Barbell Back Squat
+235,257,RDL (hip hinge),2x8-10,Romanian Deadlift
+236,258,Quad extension,1x6-10,Quad extension
+237,260,Abduction,,Hip Abduction (Machine)

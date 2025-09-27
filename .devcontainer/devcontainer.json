@@ -1,0 +1,20 @@
+{
+  "name": "lifting-analytics",
+  // Use the Docker Compose file from the infra directory
+  "dockerComposeFile": ["../infra/docker-compose.yml"],
+  // Identify the backend service as the primary workspace container
+  "service": "backend",
+  "workspaceFolder": "/workspace",
+  // Forward ports to the host so the API and UI are reachable
+  "forwardPorts": [8000, 5173],
+  // Install recommended VS Code extensions
+  "extensions": [
+    "ms-python.python",
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint"
+  ],
+  // Run tasks after the container is created
+  "postCreateCommand": "pip install -r backend/requirements.txt && npm install --prefix frontend",
+  // Persist command history across restarts
+  "remoteUser": "vscode"
+}

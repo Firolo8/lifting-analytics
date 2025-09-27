@@ -1,0 +1,14 @@
+fastapi[all]
+uvicorn[standard]
+SQLAlchemy
+alembic
+pydantic
+psycopg2-binary
+python-dotenv
+# Development and testing
+pytest
+httpx
+ruff
+black
+isort
+mypy

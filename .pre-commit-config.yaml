@@ -1,0 +1,38 @@
+repos:
+  # Python formatters and linters
+  - repo: https://github.com/psf/black
+    rev: 23.9.1
+    hooks:
+      - id: black
+        language_version: python3
+        additional_dependencies: ["black==23.9.1"]
+        files: backend/
+
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.0.291
+    hooks:
+      - id: ruff
+        args: ["--fix"]
+        files: backend/
+
+  - repo: https://github.com/PyCQA/isort
+    rev: 5.12.0
+    hooks:
+      - id: isort
+        args: ["--profile", "black", "--check-only"]
+        files: backend/
+
+  - repo: https://github.com/pre-commit/mirrors-mypy
+    rev: v1.5.1
+    hooks:
+      - id: mypy
+        args: ["--ignore-missing-imports"]
+        files: backend/
+
+  # JavaScript/TypeScript linter
+  - repo: https://github.com/pre-commit/mirrors-eslint
+    rev: v8.50.0
+    hooks:
+      - id: eslint
+        additional_dependencies: ["eslint", "@typescript-eslint/eslint-plugin", "@typescript-eslint/parser"]
+        files: frontend/

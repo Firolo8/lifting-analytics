@@ -1,0 +1,187 @@
+session_id,exercise_id,exercise_name,weight,weight_raw,weight_each_dumbbell,reps,reps_raw,notes,line
+1,1.0,Barbell Bench Press,265.0,265,False,,probably,3(horrible spotter) probably,265 x probably 3(horrible spotter)
+1,1.0,Barbell Bench Press,245.0,245,False,3.0,3,pause reps,245 x 3 pause reps
+6,5.0,Cable Triceps Pushdown,100.0,100,False,3.0,3,turned drop set cuz it was 3 bad reps,100 x 3 turned drop set cuz it was 3 bad reps
+7,7.0,Shoulder Press Machine,120.0,120,False,5.5,5.5,,120x5.5
+13,11.0,Romanian Deadlift,275.0,275,False,4.0,4,,275x 4
+16,15.0,Barbell Bench Press,265.0,265,False,3.0,3,"(2 were perfect, 3rd touched by spotter)","265 x 3 (2 were perfect, 3rd touched by spotter)"
+16,15.0,Barbell Bench Press,245.0,245,False,4.0,4,ish (was more but assisted hard set fs),245 x 4ish (was more but assisted hard set fs)
+33,,,170.0,170,False,6.0,6,(hard😓),170 x 6 (hard😓)
+40,,,45.0,45,False,13.0,13,ish forgot to count,45 x 13ish forgot to count
+42,,,267.0,267,False,14.0,14,,267x 14
+45,29.0,Dumbbell Incline Bench Press,100.0,100,False,5.0,5,,100x5
+45,30.0,High Row (Machine),220.0,220,False,8.0,8,,220x8
+45,30.0,High Row (Machine),220.0,220,False,7.0,7,,220x7
+47,32.0,Cable Triceps Pushdown,95.0,95,False,8.0,8,,95x 8
+47,32.0,Cable Triceps Pushdown,40.0,40,False,10.0,10,,40x10
+47,33.0,Preacher Curl (Freeweight),100.0,100,False,5.0,5,,100x5
+47,34.0,Preacher Curl (Machine),160.0,160,False,6.0,6,,160x6
+48,35.0,Seated Leg Curl,170.0,170,False,4.0,4,(very hard),170 x 4(very hard)
+48,35.0,Seated Leg Curl,160.0,160,False,6.0,6,(hard),160 x 6(hard)
+49,,,365.0,365,False,2.0,2,(lost balance so bad bro😑),365 x 2(lost balance so bad bro😑)
+49,37.0,Romanian Deadlift,335.0,335,False,2.0,2,(belt got loose so I stopped),335x 2 (belt got loose so I stopped)
+49,37.0,Romanian Deadlift,315.0,315,False,6.0,6,(just gotta get better with the set up),315x 6 (just gotta get better with the set up)
+49,38.0,Single leg Quad Extension,140.0,140,False,8.0,8,,140x 8
+49,39.0,Hip Abduction (Machine),200.0,200,False,8.0,8,"(was in a rush, set hardly counts lowk)","200x8 (was in a rush, set hardly counts lowk)"
+54,42.0,Db incline,100.0,100,False,4.0,4,,100x 4
+63,47.0,High Row (Machine),235.0,235,False,7.0,7,(very mid form tbh),235 x 7 (very mid form tbh)
+64,48.0,Lat Pulldown (Wide Grip),255.0,255,False,7.0,7,,255x 7
+65,49.0,Seated Row (Neutral Low Grip),205.0,205,False,4.0,4,"(hard set, elbows barely parallel)","205 x 4 (hard set, elbows barely parallel)"
+65,50.0,Preacher Curl (Machine),190.0,190,False,6.5,6.5,,190x 6.5
+65,50.0,Preacher Curl (Machine),180.0,180,False,5.0,5,,180x 5
+65,51.0,Dumbbell Hammer Curl,65.0,65,True,17.5,17.5,(swung a bit lowk),65s x 17.5 (swung a bit lowk)
+68,53.0,Barbell Back Squat,365.0,365,False,4.0,4,,365x 4
+68,53.0,Barbell Back Squat,365.0,365,False,3.0,3,,365x 3
+70,54.0,SL Quad extension,157.5,157.5,False,8.0,8,(great set super hard),157.5 x 8 (great set super hard)
+72,56.0,Cable Triceps Pushdown,100.0,100,False,9.0,9,(0rir),100 x 9 (0rir)
+73,57.0,Preacher Curl (Machine),200.0,200,False,6.0,6,(7 super close),200 x 6 (7 super close)
+73,57.0,Preacher Curl (Machine),190.0,190,False,4.0,4,(failure),190 x 4 (failure)
+78,62.0,Lat Pulldown (Wide Grip),250.0,250,False,7.5,7.5,,250x 7.5
+79,63.0,High Row (Machine),235.0,235,False,5.0,5,+ 3 kelso,235x 5 + 3 kelso
+82,65.0,Leg Extension (Single-Leg),180.0,180,False,7.0,7,(RPE 10),180 x 7 (RPE 10)
+82,65.0,Leg Extension (Single-Leg),180.0,180,False,5.0,5,(bad set😕),180 x 5 (bad set😕)
+83,67.0,Barbell Bench Press,255.0,255,False,4.0,4,(failed 5th W spotter),255 x 4 (failed 5th W spotter)
+83,67.0,Barbell Bench Press,245.0,245,False,4.0,4,paused,245 x 4 paused
+83,68.0,Dumbbell Incline Bench Press,100.0,100,False,5.0,5,"(might’ve lost count, maybe 6)","100 x 5 (might’ve lost count, maybe 6)"
+94,75.0,High Row (Machine),235.0,235,False,6.0,6,(I think form improved tho),235 x 6 (I think form improved tho)
+95,76.0,Lat Pulldown (Wide Grip),255.0,255,False,8.0,8,,255x 8
+102,80.0,Barbell Back Squat,365.0,365,False,4.0,4,,365x 4
+102,80.0,Barbell Back Squat,365.0,365,False,3.0,3,,365x 3
+108,83.0,Barbell Bench Press,265.0,265,False,4.0,4,(rpe 9/10),265 x 4 (rpe 9/10)
+108,84.0,Dumbbell Incline Bench Press,100.0,100,False,5.0,5,,100x5
+108,85.0,Machine Chest Fly,285.0,285,False,6.0,6,(maybe 7) f,285 x 6 (maybe 7) f
+108,86.0,High Row (Machine),235.0,235,False,6.0,6,(mid form),235 x 6 (mid form)
+108,86.0,High Row (Machine),220.0,220,False,7.0,7,(1-2 rir cuz last set was failure),220 x 7 (1-2 rir cuz last set was failure)
+108,87.0,Lat Pulldown (Wide Grip),255.0,255,False,9.0,9,(1 rir?),255 x 9 (1 rir?)
+109,88.0,SA Tricep pushdown,35.0,35,False,7.0,7,(lock out questionable but I think close enough) right wasn’t as good,35 x 7(lock out questionable but I think close enough) right wasn’t as good
+110,,,40.0,40,False,11.0,11,f,40x11 f
+113,90.0,Romanian Deadlift,345.0,345,False,4.0,4,(ego lift ngl),345 x 4 (ego lift ngl)
+113,91.0,Leg Extension (Single-Leg),180.0,180,False,,sooo,close to 6 (RPE 10) sooo,180 x sooo close to 6 (RPE 10)
+113,91.0,Leg Extension (Single-Leg),170.0,170,False,13.0,13,holy Cardio (that’s literally full stack 😕),170 x 13 holy Cardio (that’s literally full stack 😕)
+113,92.0,Hip Abduction (Machine),260.0,260,False,16.0,16,f,260 x 16f
+120,97.0,Cable Triceps Pushdown (Single Arm),30.0,30,False,5.5,5.5,,30 x 5.5
+121,98.0,Shoulder Press Machine,120.0,120,False,4.0,4,,120x 4
+128,103.0,Preacher Curl (Freeweight),110.0,110,False,4.0,4,,110x 4
+132,105.0,Barbell Back Squat,365.0,365,False,2.0,2,,365x 2
+135,107.0,SL Quad extension,165.0,165,False,4.0,4,🙃,165 x 4🙃
+138,108.0,Barbell Bench Press,265.0,265,False,4.0,4,(rpe 7-8),265 x 4 (rpe 7-8)
+138,108.0,Barbell Bench Press,245.0,245,False,4.0,4,pause,245 x 4 pause
+138,109.0,Dumbbell Incline Bench Press,100.0,100,False,5.0,5,,100x5
+138,110.0,Machine Chest Fly,300.0,300,False,7.0,7,f,300 x 7f
+138,111.0,High Row (Machine),235.0,235,False,7.0,7,+ Kelso f(mid form),235 x 7 + Kelso f(mid form)
+138,112.0,Lat Pulldown (Wide Grip),265.0,265,False,8.0,8,1rir,265 x 8 1rir
+138,112.0,Lat Pulldown (Wide Grip),250.0,250,False,8.0,8,f,250 x 8 f
+138,112.0,Lat Pulldown (Wide Grip),40.0,40,False,11.0,11,f,40x 11 f
+139,113.0,UNI Tricep pushdown,35.0,35,False,6.0,6,f,35 x 6f
+142,115.0,Romanian Deadlift,355.0,355,False,5.0,5,(form very mid tbh couldn’t find 5lbs for 345),355 x 5 (form very mid tbh couldn’t find 5lbs for 345)
+142,116.0,Leg Extension (Single-Leg),180.0,180,False,7.0,7,f,180 x 7 f
+142,117.0,Seated Leg Curl,175.0,175,False,4.0,4,f (ego lift😪),175 x 4 f (ego lift😪)
+142,118.0,Hip Abduction (Machine),260.0,260,False,13.0,13,"f (bad set cuz kept cramping, did assist reps)","260 x 13 f (bad set cuz kept cramping, did assist reps)"
+146,120.0,Dumbbell Incline Bench Press,100.0,100,False,4.0,4,"(feeling fatigued today, 1 rir)","100 x 4 (feeling fatigued today, 1 rir)"
+146,120.0,Dumbbell Incline Bench Press,100.0,100,False,5.5,5.5,f,100 x 5.5 f
+146,121.0,Machine Chest Fly,305.0,305,False,7.0,7,0rir,305 x 7 0rir
+149,123.0,Shoulder Press Machine,120.0,120,False,6.0,6,,120x 6
+150,124.0,Reverse Pec Deck (Single Arm),30.0,30,False,10.0,10,f,30 x 10 f
+150,124.0,Reverse Pec Deck (Single Arm),25.0,25,False,14.0,14,f,25 x 14 f
+150,125.0,High Row (Machine),235.0,235,False,7.0,7,form getting better (8th rep wasn’t good enough),235 x 7 form getting better (8th rep wasn’t good enough)
+150,125.0,High Row (Machine),235.0,235,False,6.0,6,f,235 x 6 f
+150,126.0,Lat Pulldown (Wide Grip),270.0,270,False,6.0,6,"(to heavy for know, swung a lot)","270 x 6 (to heavy for know, swung a lot)"
+153,,,110.0,110,False,5.0,5,great set,110 x 5 great set
+156,129.0,Barbell Back Squat,365.0,365,False,5.0,5,(🥳 set was kid tho),365x 5 (🥳 set was kid tho)
+156,129.0,Barbell Back Squat,365.0,365,False,2.0,2,(messed up the form reallyyy bad),365 x 2 (messed up the form reallyyy bad)
+156,130.0,Lying Leg Curl,175.0,175,False,5.5,5.5,,175 x 5.5
+156,130.0,Lying Leg Curl,165.0,165,False,6.0,6,f,165 x 6 f
+156,131.0,SL Quad extension,185.0,185,False,5.0,5,"(had to use other leg to get it up, then started counting)","185 x 5 (had to use other leg to get it up, then started counting)"
+159,,,35.0,35,False,5.0,5,f,35 x 5f
+159,,,30.0,30,False,8.0,8,0rir,30 x 8 0rir
+159,133.0,Preacher Curl (Machine),110.0,110,False,5.0,5,(left energy in the tank),110 x 5 (left energy in the tank)
+159,133.0,Preacher Curl (Machine),110.0,110,False,6.0,6,0rir,110 x 6 0rir
+159,134.0,Dumbbell Lateral Raise,45.0,45,False,8.0,8,f,45 x 8f
+159,135.0,Machine Chest Fly,310.0,310,False,7.0,7,0rir,310 x 7 0rir
+163,138.0,High Row (Machine),235.0,235,False,6.0,6,"+ 2 kelso (honestly horrible form, go down to 225 next time)","235 x 6 + 2 kelso (honestly horrible form, go down to 225 next time)"
+166,140.0,Leg Extension (Single-Leg),180.0,180,False,5.0,5,(had to lift it up with 2 legs tho then started counting),180 x 5 (had to lift it up with 2 legs tho then started counting)
+166,141.0,Seated Leg Curl,175.0,175,False,6.5,6.5,,175 x 6.5
+168,143.0,Barbell Bench Press,265.0,265,False,4.0,4,recorded,265 x 4 recorded
+169,,,40.0,40,False,12.0,12,f,40 x 12f
+169,144.0,Dumbbell Incline Bench Press,105.0,105,False,4.0,4,rec f,105 x 4 rec f
+169,144.0,Dumbbell Incline Bench Press,100.0,100,False,5.0,5,f,100 x 5f
+169,145.0,Machine Chest Fly,310.0,310,False,7.0,7,(7 rep bad)f,310 x 7 (7 rep bad)f
+169,146.0,Cable Triceps Pushdown (Single Arm),35.0,35,False,6.0,6,(6 rep awful🤷,35 x 6 (6 rep awful🤷
+169,146.0,Cable Triceps Pushdown (Single Arm),30.0,30,False,8.0,8,f,30 x 8f
+174,149.0,High Row (Machine),242.5,242.5,False,5.0,5,(went up on accident 5 good 6th bad),242.5 x 5 (went up on accident 5 good 6th bad)
+174,149.0,High Row (Machine),227.2,227.2,False,7.0,7,f,227.2 x 7f
+177,152.0,Preacher Curl (Freeweight),110.0,110,False,,I,think 4 (gripped it wrong tho😑) I,110x I think 4 (gripped it wrong tho😑)
+177,152.0,Preacher Curl (Freeweight),110.0,110,False,6.0,6,f (much better set),110 x 6 f (much better set)
+177,153.0,Dumbbell Hammer Curl,75.0,75,True,14.0,14,(mid set),75s x 14 (mid set)
+177,153.0,Dumbbell Hammer Curl,70.0,70,True,16.0,16,(trap was bothering me and messed up grip,70s x 16 (trap was bothering me and messed up grip
+178,154.0,Barbell Back Squat,365.0,365,False,5.0,5,,365x 5
+179,,,365.0,365,False,5.0,5,1rir,365 x 5 1rir
+179,155.0,Quad extension,305.0,305,False,10.0,10,(mid set),305 x 10 (mid set)
+184,158.0,Dumbbell Incline Bench Press,105.0,105,False,5.0,5,(10rpe),105 x 5 (10rpe)
+184,159.0,Machine Chest Fly,315.0,315,False,6.0,6,f,315 x 6f
+184,160.0,High Row (Machine),225.0,225,False,10.0,10,f (230 next time),225 x 10f (230 next time)
+184,161.0,Lat Pulldown (Wide Grip),275.0,275,False,8.0,8,f,275 x 8f
+184,161.0,Lat Pulldown (Wide Grip),265.0,265,False,6.0,6,+ assist,265 x 6 + assist
+184,161.0,Lat Pulldown (Wide Grip),45.0,45,False,12.0,12,f,45 x 12f
+184,162.0,Cable Triceps Pushdown,100.0,100,False,6.0,6,rec,100 x 6 rec
+187,163.0,Barbell Back Squat,375.0,375,False,1.0,1,(😑😑😫 bad day ig idk wasn’t very confident,375 x 1 (😑😑😫 bad day ig idk wasn’t very confident
+189,,,175.0,175,False,6.5,6.5,,175 x 6.5
+189,165.0,Leg Extension (Single-Leg),172.5,172.5,False,5.0,5,(I think quads just really fatigued),172.5 x 5 (I think quads just really fatigued)
+192,167.0,Barbell Bench Press,265.0,265,False,3.0,3,😑😑😑,265 x 3😑😑😑
+192,167.0,Barbell Bench Press,245.0,245,False,3.0,3,pause reps😑(didn’t try a 4th),245 x 3pause reps😑(didn’t try a 4th)
+192,168.0,Dumbbell Incline Bench Press,105.0,105,False,4.0,4,0rir,105 x 4 0rir
+192,168.0,Dumbbell Incline Bench Press,100.0,100,False,5.0,5,f,100 x 5f
+193,,,40.0,40,False,12.0,12,f,40 x 12f
+193,169.0,Machine Chest Fly,315.0,315,False,6.0,6,f,315 x 6 f
+193,170.0,Cable Triceps Pushdown (Single Arm),35.0,35,False,3.0,3,😑,35 x 3😑
+193,170.0,Cable Triceps Pushdown (Single Arm),30.0,30,False,6.0,6,f,30 x 6f
+196,,,25.0,25,False,15.0,15,f,25 x 15f
+196,173.0,High Row (Machine),230.0,230,False,8.0,8,(DONT GO UP NEXT SESSION),230 x 8 (DONT GO UP NEXT SESSION)
+196,173.0,High Row (Machine),225.0,225,False,8.0,8,f,225 x 8f
+197,174.0,Lat Pulldown (Wide Grip),280.0,280,False,6.0,6,good 1 bad,280 x 6 good 1 bad
+197,174.0,Lat Pulldown (Wide Grip),270.0,270,False,8.0,8,good 1 bad,270 x 8 good 1 bad
+202,178.0,Lying Leg Curl,177.5,177.5,False,8.0,8,f,177.5 x 8f
+203,180.0,Rdls,365.0,365,False,6.0,6,rec (hard set but might’ve had 1 more based on the vid),365 x 6 rec (hard set but might’ve had 1 more based on the vid)
+209,185.0,Pec Deck Fly,315.0,315,False,6.0,6,f,315 x 6 f
+209,186.0,High Row (Machine),230.0,230,False,7.5,7.5,rec (better form first few I think),230 x 7.5 rec (better form first few I think)
+211,,,270.0,270,False,9.0,9,(6 min rest😅),270 x 9 (6 min rest😅)
+212,190.0,Shoulder Press Machine (Neutral),180.0,180,False,6.0,6,hard,180 x 6 hard
+215,192.0,Leg Extension (Single-Leg),180.0,180,False,6.0,6,f,180 x 6f
+218,195.0,Hip Adduction (Machine),207.5,207.5,False,5.75,5.75,,207.5 x 5.75
+222,197.0,Dumbbell Lateral Raise,45.0,45,False,12.0,12,f,45 x 12f
+222,197.0,Dumbbell Lateral Raise,40.0,40,False,11.0,11,f,40 x 11f
+222,198.0,Smith/Dumbbell Incline Press,105.0,105,False,3.5,3.5,,105 x 3.5
+224,200.0,Cable Triceps Pushdown,45.0,45,False,6.0,6,right arm 45x8,45 x 6 right arm 45x8
+224,200.0,Cable Triceps Pushdown,40.0,40,False,9.0,9,f matched,40 x 9f matched
+225,202.0,Shoulder Press Machine (Neutral/Frontal),140.0,140,False,3.0,3,(def gotta drop next time),140 x 3 (def gotta drop next time)
+226,203.0,Reverse Pec Deck,30.0,30,False,7.0,7,"(NEED to warm up more, thought I was fine)","30 x 7 (NEED to warm up more, thought I was fine)"
+229,205.0,Lat Pulldown (Wide Grip),285.0,285,False,5.0,5,(knees weren’t stable),285 x 5 (knees weren’t stable)
+232,,,110.0,110,False,4.0,4,"(hoping it’s just the early lift that’s making me weak since I haven’t eaten much, 😪)","110 x 4 (hoping it’s just the early lift that’s making me weak since I haven’t eaten much, 😪)"
+234,209.0,Barbell Bench Press,265.0,265,False,3.0,3,0rir,265 x 3 0rir
+235,,,27.5,27.5,False,6.0,6,Cuffed f,Cuffed 27.5 x 6f
+235,210.0,Dumbbell Incline Bench Press,100.0,100,False,4.0,4,f,100 x 4f
+235,211.0,Pec Deck Fly,307.5,307.5,False,4.0,4,f,307.5 x 4f
+235,213.0,Weighted Pull-Up,45.0,45,False,7.0,7,(rec),45 x  7(rec)
+235,213.0,Weighted Pull-Up,45.0,45,False,5.0,5,rec,45 x 5 rec
+237,216.0,Shoulder press dumbbells or machine,160.0,160,False,4.0,4,(improper rest cuz rush),160 x 4 (improper rest cuz rush)
+240,218.0,Leg Extension (Single-Leg),180.0,180,False,6.0,6,f,180 x 6f
+240,219.0,Barbell Back Squat,375.0,375,False,2.0,2,rec,375 x 2 rec
+240,219.0,Barbell Back Squat,365.0,365,False,2.0,2,rec,365 x 2 rec
+243,221.0,Barbell Bench Press (Paused),245.0,245,False,4.0,4,f rec (4 was def easier tho),245 x 4f rec (4 was def easier tho)
+244,222.0,Dumbbell Lateral Raise,45.0,45,False,13.0,13,Dumbbell f,  Dumbbell 45 x 13f
+244,222.0,Dumbbell Lateral Raise,200.0,200,False,2.0,2,(HOLY I FELL OFF💔💔),200 x 2 (HOLY I FELL OFF💔💔)
+246,224.0,Cable Triceps Pushdown,50.0,50,False,5.0,5,(stay at this weight prob),50 x 5 (stay at this weight prob)
+247,225.0,Machine Triceps Dip,277.5,277.5,False,8.0,8,maybe 9 lowk forgot,277.5 x 8 maybe 9 lowk forgot
+250,228.0,High Row (Machine),235.0,235,False,9.0,9,(much better form than weeks ago) (STAY THIS WEIGHT FOR AT LEAST ONE MORE SESSION),235 x 9 (much better form than weeks ago) (STAY THIS WEIGHT FOR AT LEAST ONE MORE SESSION)
+251,229.0,Weighted Pull-Up,45.0,45,False,5.0,5,f,45 x 5f
+252,231.0,Preacher Curl (Machine),110.0,110,False,5.0,5,f,110 x 5f
+252,231.0,Preacher Curl (Machine),110.0,110,False,4.0,4,f,110 x 4f
+17,,,35.0,35,False,,,reps missing,35 x
+42,,,200.0,200,False,,,reps missing,200 x
+65,,,,,False,6.0,6,pull-ups,6pull ups
+128,102.0,Low Row (Machine),130.0,130,True,6.5,6.5,each arm,130 (each arm) x 6.5
+203,,,365.0,365,False,,,reps missing,365 x
+212,189.0,Preacher Curl (Machine),200.0,200,False,6.0,6,full stack,200 (full stack) x 6 great
+235,212.0,High Row (Machine),,5x45 each side,False,6.0,6,plate-math per-side,5 45s each side x 6 rec
+242,,,207.5,207.5,False,,,reps missing,207.5 x
+262,,,1.0,1,False,,,reps missing,1 x
