@@ -70,13 +70,41 @@ export async function getSetDistribution(
 }
 
 export async function getBwCaloriesOverlay(
-  params?: { from?: string; to?: string; user_id?: number }
+  params?: { from?: string; to?: string; user_id?: number; smooth?: number }
 ) {
   const query = new URLSearchParams();
   if (params?.from) query.set('from', params.from);
   if (params?.to) query.set('to', params.to);
   if (params?.user_id) query.set('user_id', String(params.user_id));
+  if (params?.smooth) query.set('smooth', String(params.smooth));
   return request<any>(`${API_URL}/api/v1/analytics/bw-calories-overlay?${query.toString()}`, {
     method: 'GET',
+  });
+}
+
+// Workout interfaces and endpoints
+export interface WorkoutCreate {
+  date: string;
+  exercise: string;
+  sets: number;
+  reps: number;
+  weight: number;
+  rpe?: number | null;
+  notes?: string;
+}
+
+export interface WorkoutRead extends WorkoutCreate {
+  id: number;
+}
+
+export async function getWorkouts() {
+  return request<WorkoutRead[]>(`${API_URL}/api/v1/workouts`, { method: 'GET' });
+}
+
+export async function createWorkout(workout: WorkoutCreate) {
+  return request<WorkoutRead>(`${API_URL}/api/v1/workouts`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(workout),
   });
 }

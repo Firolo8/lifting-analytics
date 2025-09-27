@@ -85,6 +85,19 @@ You can also develop locally without Docker by running each package individually
 
 The project can be run either locally or with Docker.  You will need Python 3.11 and Node 18 if you choose the local path.
 
+### Environment variables
+
+Both the backend and frontend are configured via environment variables.  The table below lists the most important ones:
+
+| Variable             | Example value                                          | Purpose                                    |
+|----------------------|---------------------------------------------------------|--------------------------------------------|
+| `DATABASE_URL`       | `postgresql+psycopg2://user:pass@db:5432/lifting`      | Connection string for the PostgreSQL DB     |
+| `ALLOWED_ORIGINS`    | `http://localhost:5173`                                | Comma‑separated list of frontend origins    |
+| `VITE_API_URL`       | `http://localhost:8000`                                | Base URL for API requests in the frontend   |
+| `PORT`               | `8000` (backend) / `5173` (frontend)                   | Service ports when running locally          |
+
+If you deploy to managed platforms (Railway, Fly, Vercel), the corresponding dashboards let you define these values.  See [deploy.md](deploy.md) for details.
+
 ### Using Docker Compose
 
 1. **Clone the repository** and navigate to its root:
@@ -151,6 +164,52 @@ Follow these steps if you prefer to run the backend and frontend directly on you
 
    The frontend dev server will run on <http://localhost:5173> by default.
 
+## Architecture
+
+The system is organised into three layers: a React + TypeScript frontend, a FastAPI backend with SQLAlchemy and Alembic, and a PostgreSQL database.  A simplified architecture diagram is shown below:
+
+```mermaid
+graph LR
+  subgraph Frontend
+    F[React \n Vite \n Tailwind]
+  end
+  subgraph Backend
+    B[FastAPI \n SQLAlchemy]
+  end
+  subgraph Database
+    D[(PostgreSQL)]
+  end
+  F -->|REST JSON| B
+  B -->|SQL| D
+```
+
+Static assets (HTML, JS, CSS) are served by the frontend container in production, while API calls target the backend.  The backend reads and writes to the database and exposes analytics endpoints consumed by the charts in the UI.
+
+### Screenshots
+
+Below are placeholders illustrating the major pages.  Replace these with real screenshots after deploying the application:
+
+| Page       | Preview |
+|------------|---------|
+| Dashboard  | ![Dashboard screenshot](placeholder_light_gray_block.png) |
+| Log        | ![Log page screenshot](placeholder_light_gray_block.png) |
+| Templates  | ![Templates screenshot](placeholder_light_gray_block.png) |
+| Analytics  | ![Analytics screenshot](placeholder_light_gray_block.png) |
+
+### Data privacy
+
+This project is intended for personal data logging.  Do **not** use it to store sensitive or regulated data (e.g., medical records).  The provided Docker Compose file stores data in a local PostgreSQL volume; if you deploy to the cloud, ensure that your database provider enforces encryption at rest and restricts access via credentials and IP allow‑lists.
+
+### Roadmap
+
+Key features planned for future releases include:
+
+- **Exercise library & search** – centralise exercise definitions with muscle groups, equipment and video links.
+- **Mesocycle templates** – organise programs into blocks or mesocycles with progression schemes.
+- **Authentication & multi‑user support** – allow multiple users with secure sign‑up and login.
+- **Mobile app** – develop a PWA or native app for logging on the go.
+- **Advanced analytics** – add heatmaps, correlation matrices and personalised recommendations.
+
 ## CSV Import & Seeding
 
 To populate the database with historical workouts captured in CSVs, an ETL script is provided.  Copy your data files into the `data/` directory and run the following from the repo root:
@@ -171,6 +230,53 @@ After seeding, you can inspect counts using SQL queries or by extending the API 
 * `workout_sets_improved*.csv`
 
 Ensure these files are present before running the import.  The script parses dates, normalises exercise names and assigns set indices automatically.
+
+### Importing MacroFactor Exports
+
+If you track your bodyweight and nutrition in the MacroFactor app, you can import those logs via a dedicated script.  MacroFactor exports data as an Excel workbook with multiple sheets; convert the **Scale Weight** and **Calories & Macros** sheets to CSV files (most spreadsheet editors support “Save as CSV”).  The importer expects the following headers by default (case‑insensitive):
+
+- **weights.csv** — must contain columns for `date`, `weight` and optionally `unit` (``lb`` or ``kg``).  If the unit column is omitted, weights are assumed to be kilograms.  Dates may be formatted as `YYYY-MM-DD`, `MM/DD/YYYY` or `M/D/YY`.
+- **nutrition.csv** — must contain columns for `date`, `calories`, `protein_g`, `carbs_g` and `fat_g`.
+
+To run the importer inside Docker, use the provided Makefile target.  Example:
+
+```bash
+make import-macrofactor WEIGHTS=./data/weights.csv NUTRITION=./data/nutrition.csv USER=1
+```
+
+This command will execute the following inside the backend container:
+
+```bash
+python -m app.etl.import_macrofactor \
+  --weights-csv ./data/weights.csv \
+  --nutrition-csv ./data/nutrition.csv \
+  --user-id 1
+```
+
+You can add `--dry-run` to see how many rows would be inserted or updated without writing to the database.  If your CSV uses different column names, pass a JSON file via `--map-json` to override the defaults.  For example, the following mapping file remaps MacroFactor's column names to the expected ones:
+
+```json
+{
+  "weight": "Weight (lbs)",
+  "calories": "Calories (kcal)",
+  "protein_g": "Protein (g)",
+  "carbs_g": "Carbs (g)",
+  "fat_g": "Fat (g)"
+}
+```
+
+Then run:
+
+```bash
+python -m app.etl.import_macrofactor --weights-csv weights.csv --nutrition-csv nutrition.csv \
+  --user-id 1 --map-json mapping.json
+```
+
+#### Troubleshooting
+
+* **Date parsing errors** – The importer supports several common date formats (YYYY‑MM‑DD, MM/DD/YYYY, M/D/YY).  If your dates are not recognised, ensure they match one of these formats or adjust them in a spreadsheet editor before importing.
+* **Unit conversions** – When a `unit` column is present in the weights CSV and contains `lb` or `lbs`, values are converted to kilograms automatically.  If no unit is specified, kilograms are assumed.
+* **Duplicates** – The importer uses `user_id` and `date` as a composite key for both bodyweight and nutrition tables.  Running the import multiple times will update existing rows rather than inserting duplicates.
 
 ## Development Tools
 

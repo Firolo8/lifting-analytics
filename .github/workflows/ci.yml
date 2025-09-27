@@ -35,20 +35,30 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install -r backend/requirements.txt
+          # Install test/coverage/type tools
+          pip install pytest pytest-cov mypy
 
       - name: Run linters and type checks
         run: |
-          pip install black ruff isort mypy pytest
+          # black, ruff and isort are installed by pre-commit; ensure they are available
+          pip install black ruff isort
           black --check backend
           ruff backend
           isort --check-only backend
+          # Type checking with mypy
           mypy backend
 
       - name: Run backend tests
         env:
           DATABASE_URL: postgresql+psycopg2://lifting_user:lifting_pass@localhost/lifting_db
         run: |
-          pytest backend/app/tests
+          pytest --cov=backend/app --cov-report=term-missing backend/app/tests
+
+      - name: Upload coverage report
+        uses: actions/upload-artifact@v3
+        with:
+          name: backend-coverage-report
+          path: .coverage
 
   frontend:
     runs-on: ubuntu-latest
@@ -64,11 +74,24 @@ jobs:
         run: |
           cd frontend
           npm install
+          # Install Playwright for end-to-end tests
+          npm install --save-dev @playwright/test
 
       - name: Run linter (eslint)
         run: |
           cd frontend
           npm run lint --if-present
+
+      - name: Run frontend tests
+        run: |
+          cd frontend
+          npm run test --if-present
+
+      - name: Run Playwright tests
+        run: |
+          cd frontend
+          npx playwright install --with-deps
+          npm run test:e2e --if-present
 
       - name: Build frontend
         run: |

@@ -207,14 +207,22 @@ def bw_calories_overlay(
     from_date: Optional[date] = Query(None, alias="from"),
     to_date: Optional[date] = Query(None, alias="to"),
     user_id: Optional[int] = None,
+    smooth: Optional[int] = Query(None, description="Optional rolling window size for moving averages"),
     db: Any = Depends(get_db),
 ) -> List[Dict[str, Any]]:
-    """Return bodyweight and calorie intake over time.
+    """Return bodyweight and calorie intake over time with optional smoothing.
 
     For each date where bodyweight or nutrition entries exist, returns the
-    recorded bodyweight (kg) and calories.  If ``user_id`` is omitted, all
-    entries are aggregated; otherwise only the specified user's data is
-    included.
+    recorded bodyweight (kg) and calories.  If ``user_id`` is omitted,
+    all entries are aggregated; otherwise only the specified user's
+    data is included.
+
+    When ``smooth`` is provided and greater than 1, the endpoint also
+    returns a 7‑day (or specified) moving average for both bodyweight
+    and calories in the fields ``bodyweight_avg`` and ``calories_avg``.
+    The rolling window uses the current date and the preceding
+    ``smooth - 1`` days.  Missing values are ignored when computing
+    the average.
     """
     # Import models lazily to avoid import errors when SQLAlchemy is unavailable
     try:
@@ -239,14 +247,30 @@ def bw_calories_overlay(
         nut_query = nut_query.filter(NutritionEntry.date >= from_date)
     if to_date:
         nut_query = nut_query.filter(NutritionEntry.date <= to_date)
-    nut_entries = {e.date: e.calories for e in nut_query.all()}
+    nut_entries = {e.date: float(e.calories) for e in nut_query.all()}
     # Combine dates
     dates = sorted(set(bw_entries.keys()) | set(nut_entries.keys()))
-    result = []
-    for d in dates:
-        result.append({
+    result: List[Dict[str, Any]] = []
+    if not dates:
+        return result
+    # Precompute smoothing if requested
+    window = smooth if (smooth and smooth > 1) else None
+    for idx, d in enumerate(dates):
+        bw_val = bw_entries.get(d)
+        cal_val = nut_entries.get(d)
+        row: Dict[str, Any] = {
             'date': d.isoformat(),
-            'bodyweight_kg': bw_entries.get(d),
-            'calories': nut_entries.get(d),
-        })
+            'bodyweight_kg': bw_val,
+            'calories': cal_val,
+        }
+        if window:
+            # Determine indices for rolling window
+            start_idx = max(0, idx - window + 1)
+            slice_dates = dates[start_idx:idx + 1]
+            # Compute averages ignoring None values
+            bw_vals = [bw_entries.get(dd) for dd in slice_dates if bw_entries.get(dd) is not None]
+            cal_vals = [nut_entries.get(dd) for dd in slice_dates if nut_entries.get(dd) is not None]
+            row['bodyweight_avg'] = (sum(bw_vals) / len(bw_vals)) if bw_vals else None
+            row['calories_avg'] = (sum(cal_vals) / len(cal_vals)) if cal_vals else None
+        result.append(row)
     return result
