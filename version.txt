@@ -1,0 +1,10 @@
+63b235a393fa32f6e1a3f8230f4aa7a1b348c6e5
+
+## Changelog since last package
+
+* Added MacroFactor importer script and helper utilities under `backend/app/etl`, providing CLI to import weight and nutrition data from MacroFactor CSVs with idempotent upserts, unit conversion, and date parsing. Updated `Makefile` with `import-macrofactor` target.
+* Introduced optional smoothing to the `bw-calories-overlay` analytics endpoint (`smooth` query parameter) with 7‑day moving average support and updated frontend to toggle between raw and smoothed lines.
+* Added new unit tests for MacroFactor import functions and updated CI workflow to include pytest coverage, mypy, ESLint, and Playwright (front‑end) checks.
+* Enhanced README with quick start instructions, environment variable table, Mermaid architecture diagram, screenshots placeholders, data privacy note, roadmap, and import documentation. Added `CONTRIBUTING.md` and `deploy.md` with comprehensive deployment instructions for Railway and Supabase/Fly/Vercel.
+* Filled out the MIT license with name and year.
+* Added `backend/fly.toml` for Fly.io deployment configuration.
