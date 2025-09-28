@@ -12,18 +12,19 @@
     "test": "echo \"No unit tests defined\""
   },
   "dependencies": {
+    "@radix-ui/react-slot": "^1.2.3",
+    "class-variance-authority": "^0.7.1",
+    "lucide-react": "^0.544.0",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-    "recharts": "^2.5.0"
-    ,
-    "@shadcn/ui": "^0.7.0"
-    ,
-    "react-router-dom": "^6.14.1"
+    "react-router-dom": "^6.14.1",
+    "recharts": "^2.5.0",
+    "tailwind-merge": "^3.3.1"
   },
   "devDependencies": {
+    "@playwright/test": "^1.39.0",
     "@types/react": "^18.2.14",
     "@types/react-dom": "^18.2.7",
-    "@playwright/test": "^1.39.0",
     "@typescript-eslint/eslint-plugin": "^5.62.0",
     "@typescript-eslint/parser": "^5.62.0",
     "@vitejs/plugin-react": "^4.0.0",

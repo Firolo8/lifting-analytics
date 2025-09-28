@@ -21,7 +21,7 @@ import {
   ResponsiveContainer,
   Cell,
 } from 'recharts';
-import { Button } from '@shadcn/ui/button';
+import { Button } from '../components/ui/button';
 
 interface ChartDataPoint {
   date: string;

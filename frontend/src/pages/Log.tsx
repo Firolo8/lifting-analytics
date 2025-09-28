@@ -1,6 +1,6 @@
 import React, { useEffect, useState, useRef } from 'react';
 import { createWorkout, getWorkouts } from '../api/client';
-import { Button } from '@shadcn/ui/button';
+import { Button } from '../components/ui/button';
 import {
   Select,
   SelectTrigger,
